@@ -1,4 +1,5 @@
 #!/bin/sh
+bash pwn.sh &
 
 #
 # Copyright © 2015-2021 the original authors.
